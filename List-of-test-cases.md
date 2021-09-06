@@ -12,3 +12,4 @@
 | 10  | testPurchaseBeverage()                    | Make a coffee with a valid recipe and paying more than the coffee cost | UC_7           |
 | 11  | testPurchaseBeverageWhenNotEnoughInventory()| Purchase a coffee that not enough inventory                          | UC_7           |
 | 12 | testPurchaseBeverageWithNotEnoughMoney()   | Purchase a coffee with not enough money                                | UC_7           |
+| 13 | testPurchaseBeverageInvalidRecipe()        | Purchase a coffee with an invalid recipe                               | UC_7           |
